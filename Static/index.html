@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Question Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Question Generator</h1>
+
+    <form action="/generate" method="post">
+        <!-- Subject dropdown -->
+        <label for="subject">Choose a subject:</label>
+        <select id="subject" name="subject" required>
+            <option value="math">Mathematics</option>
+            <option value="science">Science</option>
+            <option value="history">History</option>
+            <option value="geography">Geography</option>
+            <option value="english">English</option>
+        </select><br><br>
+
+        <!-- Topic input -->
+        <label for="topic">Topic:</label>
+        <input type="text" id="topic" name="topic" placeholder="e.g. Quadratic Equations" required><br><br>
+
+        <!-- Number of Questions -->
+        <label for="num_questions">Number of Questions:</label>
+        <input type="number" id="num_questions" name="num_questions" min="1" max="20" required><br><br>
+
+        <button type="submit">Generate Questions</button>
+    </form>
+
+    <!--RESULTS-->
+
+    <p class="footer">Built by Daniella Appiah Amoa</p>
+</div>
+</body>
+</html>
